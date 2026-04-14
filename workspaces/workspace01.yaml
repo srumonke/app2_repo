@@ -7,6 +7,7 @@ workspaces:
     repository: app2_repo
     repository_branch: main
     repository_path: ""
+    repository_connector: app2_twilio_connector
     cost_estimation_enabled: false
     terraform_variables:
       workspace_name:

@@ -16,20 +16,3 @@ workspaces:
       environment:
         value: dev
         value_type: string
-  sruthi:
-    name: sruthi-workspace
-    identifier: sruthi_workspace
-    provisioner_type: terraform
-    provisioner_version: "1.5.7"
-    repository: app2_repo
-    repository_branch: main
-    repository_path: ""
-    repository_connector: app2_twilio_connector
-    cost_estimation_enabled: false
-    terraform_variables:
-      workspace_name:
-        value: sruthi-workspace
-        value_type: string
-      environment:
-        value: dev
-        value_type: string
